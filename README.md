@@ -69,3 +69,9 @@ Página única **"Loja a Varejo"**, com título "Vendas de Eletrodomésticos", c
 
 Projeto de **William Oshiro** — Customer Success/CX com dados aplicados a vendas e clientes, estudante de Banco de Dados (Mackenzie EAD).
 LinkedIn: https://www.linkedin.com/in/williamoshiro/
+
+## Outros projetos
+
+- 🐍 **[Análise de Vendas em Python](https://github.com/willoshiro/analise-vendas-python)** — análise com pandas respondendo 5 perguntas de negócio sobre 1.668 pedidos.
+- 🗄️ **[SQL — Banco de Dados para Data Science](https://github.com/willoshiro/sql-banco-de-dados-data-science)** — modelagem da Fábrica Aurora em SQL Server 2025 Express.
+- 👤 **[Meu perfil no GitHub](https://github.com/willoshiro)** — CS/CX com dados aplicados a vendas e clientes.
